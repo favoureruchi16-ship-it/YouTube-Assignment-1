@@ -3,6 +3,7 @@ section{
     padding: 10px;
     border-radius: 10px;
     background-color: black;
+    margin-bottom: 10px;
 }
 .container1{
     border: none;
@@ -20,6 +21,7 @@ section{
     display: flex;
     margin-top: 20px;
     background-color: rgb(43, 41, 41);
+    
 }
 .box1, .box2, .box3{
     border: none;
@@ -29,16 +31,19 @@ section{
 .box1 img{
     width: 100%;
     border-radius: 7px;
+    height: 300px;
 
 }
 .box2 img{
     width: 100%;
     border-radius: 7px;
+    height: 300px;
 
 }
 .box3 img{
     width: 100%;
     border-radius: 7px;
+    height: 300px;
     
 }
 .container1 h1, p{
@@ -49,7 +54,7 @@ section{
 .container1 button{
     background-color: white;
     color: black;
-    padding: 5px 20px;
+    padding: 5px 30px;
     border-radius: 15px;
     border: transparent;
 
@@ -58,6 +63,7 @@ section{
      background-color: coral;
      color: black;
      border: transparent;
+     cursor: pointer;
 }
     
 .box4, .box5, .box6{
@@ -68,27 +74,28 @@ section{
 .box4 img{
     width: 100%;
     border-radius: 10px;
-    height: 500px;
+    height: 300px;
 }
 .box5 img{
     width: 100%;
     border-radius: 10px;
-    height: 500px;
+    height: 300px;
 }
 .box6 img{
     width: 100%;
     border-radius: 10px;
-    height: 500px;
+    height: 300px;
 }
 .container2 h1, p{
     color: white;
     font-family: Arial, Helvetica, sans-serif;
     font-size: medium;
+    
 }
 .container2 button{
     background-color: white;
     color: black;
-    padding: 5px 20px;
+    padding: 5px 30px;
     border-radius: 15px;
     border: transparent;
 
@@ -97,4 +104,108 @@ section{
      background-color: coral;
      color: black;
      border: transparent;
+     cursor: pointer;
 }
+.container3{
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    margin-bottom: 20pxs;
+    background-color: black; 
+  
+}
+.box7, .box8, .box9, .box10, .box11{
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+}
+.box7 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+}
+.box8 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+}
+.box9 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+}
+.box10 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+}
+.box11 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+}
+.container3 h1, p{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+.container3 button{
+    background-color: white;
+    color: black;
+    padding: 5px 30px;
+    border-radius: 15px;
+    border: transparent;
+}
+.container3 button:hover{
+     background-color: navy;
+     color: white;
+     border: transparent;
+     cursor: pointer;
+}
+.container4{
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    margin-bottom: 20pxs;
+    background-color: black; 
+}
+.container4 h1, p{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+.box12, .box13, .box14{
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+}
+.box12 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+}
+.box13 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+}
+.box14 img{
+    width: 100%;
+    border-radius: 10px;
+    height: 300px;
+
+}
+.container4 button{
+    background-color: white;
+    color: black;
+    padding: 5px 150px;
+    border-radius: 15px;
+    border: transparent;
+}
+.container4 button:hover{
+     background-color: rgb(0, 128, 36);
+     color: white;
+     border: transparent;
+     cursor: pointer;
